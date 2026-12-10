@@ -248,7 +248,7 @@ syntax on
 colorscheme monokai
 
 " Make background transparent in terminal(rxvt).
-if &term =~ 'rxvt'
+if &term =~ 'rxvt' || &term =~ 'xterm-256color'
   colorscheme monokai
   highlight Normal ctermbg=NONE guibg=NONE
   highlight NonText ctermbg=NONE guibg=NONE
